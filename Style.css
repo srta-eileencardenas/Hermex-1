@@ -1,0 +1,18 @@
+.navbar {
+    background-color: aliceblue;
+    border:none;
+}
+
+.navbar-brand, .nav > li > a {
+    color:antiquewhite !important;
+}
+
+.nav > li > a:hover {
+    background-color: beige;
+    color: blanchedalmond !important;
+}
+
+img.logo {
+    max-width: 100%;
+    height: auto;
+}
